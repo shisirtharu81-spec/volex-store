@@ -49,27 +49,27 @@ type Language = 'EN' | 'HI';
 
 const TRANSLATIONS = {
   EN: {
-    home: "Home",
-    store: "Store Packages",
-    compare: "Rank Comparison",
-    console: "Console Dashboard",
-    login: "Link Character",
-    register: "Register VIP",
+    home: "Island Hub",
+    store: "SkyBlock Shop",
+    compare: "Rank Guide",
+    console: "Player Dashboard",
+    login: "Link Minecraft ID",
+    register: "Create Account",
     online: "ONLINE",
     currency: "Currency",
     cart: "Cart",
-    wiki: "Wiki Portal",
-    gamemodes: "Game Modes",
-    commands: "Useful Commands",
-    help: "Help Desk",
-    connectedAs: "Connected as",
+    wiki: "SkyBlock Guide",
+    gamemodes: "Realms",
+    commands: "Island Commands",
+    help: "Support",
+    connectedAs: "Playing as",
     disconnect: "Disconnect",
-    portal: "Server Portals",
-    explore: "Explore Wiki",
-    characterName: "Character Name",
-    connectButton: "Connect Character",
+    portal: "Realm Portals",
+    explore: "Explore Guide",
+    characterName: "Minecraft Username",
+    connectButton: "Link Player",
     placeholderUser: "e.g. Notch",
-    registerTitle: "Register VIP Account",
+    registerTitle: "Create VOLEXMC Account",
     registerDesc: "Simulate a VIP registration to unlock server flight privileges and monthly cosmic crates.",
     registerAction: "Generate VIP Pass",
     langName: "English"
@@ -198,11 +198,11 @@ export const Navbar: React.FC<NavbarProps> = ({
       if (nextTheme === 'emerald') {
         appEl.classList.add('theme-emerald');
         appEl.style.setProperty('--primary-glow', '#10b981');
-        setThemeChangeNotify('CYBERPUNK EMERALD ACTIVATED');
+        setThemeChangeNotify('SKYBLOCK EMERALD THEME ACTIVE');
       } else {
         appEl.classList.remove('theme-emerald');
         appEl.style.setProperty('--primary-glow', '#bf5af2');
-        setThemeChangeNotify('ABYSSAL AMETHYST ACTIVATED');
+        setThemeChangeNotify('SKYBLOCK NIGHT THEME ACTIVE');
       }
     }
     setTimeout(() => setThemeChangeNotify(null), 3000);
