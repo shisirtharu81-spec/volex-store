@@ -337,8 +337,8 @@ export const AuthPage: React.FC<AuthPageProps> = ({ onAuthSuccess, onBypass }) =
                 <div className="h-full w-full bg-[#090a10] rounded-[7px] flex items-center justify-center font-black text-xs text-white">V</div>
               </div>
               <div>
-                <span className="font-mono font-black text-[9px] tracking-widest text-[#bf5af2] uppercase block">VOLEX CENTRAL AUTHENTICATOR</span>
-                <span className="font-sans font-extrabold text-xs text-gray-400">Node Secure Key Exchange v2.5</span>
+                <span className="font-mono font-black text-[9px] tracking-widest text-[#bf5af2] uppercase block">VOLEXMC PLAYER PORTAL</span>
+                <span className="font-sans font-extrabold text-xs text-gray-400">Your gateway to the SkyBlock realm</span>
               </div>
             </div>
 
@@ -347,7 +347,7 @@ export const AuthPage: React.FC<AuthPageProps> = ({ onAuthSuccess, onBypass }) =
               onClick={onBypass}
               className="flex items-center gap-1 px-3 py-1.5 bg-white/5 hover:bg-white/10 text-gray-300 hover:text-white font-mono text-[9px] uppercase font-black rounded-lg border border-white/5 transition-all cursor-pointer"
             >
-              <span>Continue as Guest</span>
+              <span>Explore as guest</span>
               <ArrowRight className="h-3 w-3" />
             </button>
           </div>
@@ -364,8 +364,8 @@ export const AuthPage: React.FC<AuthPageProps> = ({ onAuthSuccess, onBypass }) =
                 className="space-y-6"
               >
                 <div>
-                  <h2 className="text-3xl font-black text-white font-sans tracking-tight">Access Account Node</h2>
-                  <p className="text-xs text-gray-400 mt-1">Authenticate your credentials or synchronize with social auth portals.</p>
+                  <h2 className="text-3xl font-black text-white font-sans tracking-tight">Welcome back, islander</h2>
+                  <p className="text-xs text-gray-400 mt-1">Sign in to manage your account, purchases and Minecraft profile.</p>
                 </div>
 
                 {error && (
@@ -377,7 +377,7 @@ export const AuthPage: React.FC<AuthPageProps> = ({ onAuthSuccess, onBypass }) =
 
                 <form onSubmit={handleLoginSubmit} className="space-y-4">
                   <div>
-                    <label className="text-[10px] font-mono text-gray-500 uppercase tracking-wider block mb-1.5">Username or Email Address</label>
+                    <label className="text-[10px] font-mono text-gray-500 uppercase tracking-wider block mb-1.5">Minecraft username or email</label>
                     <div className="relative">
                       <User className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-gray-500" />
                       <input
@@ -393,7 +393,7 @@ export const AuthPage: React.FC<AuthPageProps> = ({ onAuthSuccess, onBypass }) =
 
                   <div>
                     <div className="flex justify-between mb-1.5">
-                      <label className="text-[10px] font-mono text-gray-500 uppercase tracking-wider block">Security Password</label>
+                      <label className="text-[10px] font-mono text-gray-500 uppercase tracking-wider block">Account password</label>
                       <button
                         type="button"
                         onClick={() => setMode('forgot-password')}
