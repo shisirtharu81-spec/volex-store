@@ -483,12 +483,12 @@ export default function App() {
             {/* Store categories selector */}
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-purple-500/10 pb-6">
               <div>
-                <span className="text-[10px] font-mono font-black text-[#bf5af2] uppercase tracking-widest block">VOLEX CATALOGUE</span>
+                <span className="text-[10px] font-mono font-black text-[#bf5af2] uppercase tracking-widest block">VOLEXMC ITEM CATALOGUE</span>
                 <h2 className="text-3xl font-black text-white font-sans tracking-tight mt-1">
-                  SERVER STORE PACKAGES
+                  THE SKYBLOCK BAZAAR
                 </h2>
                 <p className="text-xs text-gray-400 mt-1">
-                  Select a category to explore lifetime ranks, custom keys, bundles, and Virtual Volex Coins.
+                  Browse ranks, crate keys, bundles, coins and exclusive SkyBlock upgrades.
                 </p>
               </div>
 
@@ -496,13 +496,13 @@ export default function App() {
               {connectedUser ? (
                 <div className="flex items-center gap-2 bg-purple-500/10 border border-purple-500/20 px-3.5 py-1.5 rounded-xl font-mono text-xs">
                   <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                  <span className="text-gray-400">Cart linked to: </span>
+                  <span className="text-gray-400">Player account: </span>
                   <span className="text-purple-300 font-bold">{connectedUser}</span>
                 </div>
               ) : (
                 <div className="flex items-center gap-2 bg-amber-500/10 border border-amber-500/20 px-3.5 py-1.5 rounded-xl font-mono text-xs text-amber-300">
                   <span className="h-1.5 w-1.5 rounded-full bg-amber-500"></span>
-                  <span>Username disconnected. Connect profile below!</span>
+                  <span>Minecraft account not linked yet.</span>
                 </div>
               )}
             </div>
@@ -537,9 +537,9 @@ export default function App() {
                     <Terminal className="h-5 w-5" />
                   </div>
                   <div>
-                    <h4 className="text-sm font-extrabold text-white leading-tight">Minecraft ID Required</h4>
+                    <h4 className="text-sm font-extrabold text-white leading-tight">Minecraft username required</h4>
                     <p className="text-xs text-gray-400 mt-1">
-                      You must link a character username before checkout to synchronize command dispatches correctly.
+                      Link your Minecraft username before checkout so we can identify the player receiving eligible rewards.
                     </p>
                   </div>
                 </div>
@@ -553,7 +553,7 @@ export default function App() {
                   }}
                   className="bg-amber-500 hover:bg-amber-600 text-black font-extrabold text-xs uppercase px-5 py-2.5 rounded-xl cursor-pointer transition-colors"
                 >
-                  Link ID on Home
+                  Link username
                 </button>
               </div>
             )}
@@ -581,12 +581,12 @@ export default function App() {
         {activeSection === 'perks' && (
           <div className="space-y-8 animate-fade-in">
             <div>
-              <span className="text-[10px] font-mono font-black text-cyan-400 uppercase tracking-widest block">MATRIX COMPARISON</span>
+              <span className="text-[10px] font-mono font-black text-cyan-400 uppercase tracking-widest block">RANK PERK GUIDE</span>
               <h2 className="text-3xl font-black text-white font-sans tracking-tight mt-1">
-                LUCKPERMS RANK PRIVILEGES
+                COMPARE VOLEXMC RANKS
               </h2>
               <p className="text-xs text-gray-400 mt-1">
-                A thorough breakdown of perks, multiplier increments, prefixes, and chat color modifiers for every rank.
+                Compare rank perks and see what each tier adds to your SkyBlock experience.
               </p>
             </div>
 
@@ -728,7 +728,7 @@ export default function App() {
               <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-purple-600 to-cyan-500 p-[1px]">
                 <div className="h-full w-full bg-[#0a0a0c] rounded-[7px] flex items-center justify-center font-bold text-sm text-white">V</div>
               </div>
-              <span className="font-black text-sm tracking-wider text-white">VOLEX SERVER STORE</span>
+              <span className="font-black text-sm tracking-wider text-white">VOLEXMC SKYBLOCK STORE</span>
             </div>
 
             <p className="text-xs text-gray-500 text-center md:text-right leading-relaxed font-sans max-w-md">
@@ -738,7 +738,7 @@ export default function App() {
           </div>
 
           <div className="border-t border-purple-500/5 mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] font-mono text-gray-600">
-            <span>&copy; 2026 VOLEX Network Store. All server rights reserved.</span>
+            <span>&copy; 2026 VOLEXMC SkyBlock Store. All rights reserved.</span>
             <div className="flex items-center space-x-3">
               <span className="cursor-pointer hover:text-purple-400">Terms of Service</span>
               <span>•</span>
